@@ -56,8 +56,6 @@ body { background: var(--canvas); color: var(--ink); font-family: "Source Sans 3
 .preface { margin: 1.25rem 0; border: 1px solid var(--line); border-radius: .8rem; background: white; padding: clamp(1.25rem,3vw,2.45rem); }
 .md-typeset .preface p { max-width: 82ch; margin: .85rem auto 0; }
 .md-typeset .preface p:first-child { margin-top: 0; }
-.haiku { max-width: 82ch; margin: 1.4rem auto 0; padding-top: 1.2rem; border-top: 1px solid var(--line); }
-.md-typeset .haiku p { margin: 0; padding-left: 1.05rem; border-left: 3px solid #cbb4db; color: var(--plum); font: 450 clamp(1.08rem,1.8vw,1.29rem)/1.5 "Fraunces",Georgia,serif; }
 .resource-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,22rem),1fr)); gap: 1rem; }
 .md-typeset .resource-card { display: grid; grid-template-columns: auto minmax(0,1fr); align-content: start; align-items: center; gap: .48rem .55rem; padding: 1.45rem; border: 1px solid var(--line); border-radius: .8rem; background: #fff; color: var(--ink); box-shadow: 0 6px 16px #40384409; }
 .resource-card:hover { border-color: #ad92bf; box-shadow: 0 7px 22px #40384411; }
